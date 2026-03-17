@@ -1,0 +1,4 @@
+nome;matricula;idade
+Livia;2410;18
+Vicente;2320;23
+Taylor;2510;20
